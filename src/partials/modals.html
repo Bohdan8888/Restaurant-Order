@@ -1,0 +1,107 @@
+<!-- ADD CARD MODAL -->
+
+<dialog class="card-modal">
+  <div class="modal-header">
+    <h2>Add demo card</h2>
+
+    <button class="close-card-modal" aria-label="Close">
+      ×
+    </button>
+  </div>
+
+  <div class="bank-card">
+    <div class="bank-card-top">
+      <span>BISTRO BANK</span>
+      <strong>VISA</strong>
+    </div>
+
+    <div class="bank-chip"></div>
+
+    <p class="bank-number">•••• •••• •••• 4242</p>
+
+    <div class="bank-card-bottom">
+      <span>DEMO CARD</span>
+      <span>TEST</span>
+    </div>
+  </div>
+
+  <p class="demo-notice">
+    This is a test card. No real banking information is required.
+  </p>
+
+  <button class="primary-btn save-card-btn">
+    Add card
+  </button>
+</dialog>
+
+<!-- PAYMENT CONFIRMATION MODAL -->
+
+<dialog class="payment-modal">
+  <div class="modal-header">
+    <h2>Confirm order</h2>
+
+    <button class="close-payment-modal" aria-label="Close">
+      ×
+    </button>
+  </div>
+
+  <p class="modal-description">
+    Review your order before payment.
+  </p>
+
+  <ul class="payment-list"></ul>
+
+  <div class="payment-information">
+    <div class="summary-row">
+      <span>Table</span>
+      <span class="payment-table">07</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Payment method</span>
+      <span class="selected-payment">Visa •••• 4242</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Estimated time</span>
+      <span class="estimated-time">0 min</span>
+    </div>
+  </div>
+
+  <div class="total-row">
+    <span>Amount to pay</span>
+    <span class="payment-total">0 грн</span>
+  </div>
+
+  <p class="demo-notice">
+    Demo payment. No money will be charged.
+  </p>
+
+  <button class="primary-btn confirm-payment-btn">
+    Confirm & Pay
+  </button>
+
+  <button class="cancel-payment-btn">
+    Cancel
+  </button>
+</dialog>
+
+<!-- NOTIFICATION -->
+
+<div class="notification hidden" role="status">
+  <span class="notification-icon">✓</span>
+
+  <p class="notification-text">
+    Your order has been confirmed!
+  </p>
+</div>
+
+<!-- PAYMENT ITEM TEMPLATE -->
+
+<template id="payment-item-template">
+  <li class="payment-item">
+    <span class="payment-item-name">Burger × 2</span>
+
+    <span class="payment-item-price">480 грн</span>
+  </li>
+</template>

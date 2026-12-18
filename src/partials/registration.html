@@ -1,0 +1,157 @@
+<section class="registration-page">
+  <div class="registration-card">
+    <p class="logo">BISTRO / STUDIO®</p>
+
+    <h1>Create account.</h1>
+
+    <p class="description">
+      Create your account to start ordering.
+    </p>
+
+    <form class="registration-form" method="post" novalidate>
+      <div class="form-group">
+        <label for="username">Full name</label>
+
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="Enter your name"
+          autocomplete="name"
+        />
+
+        <p class="error-message username-error"></p>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email address</label>
+
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="name@example.com"
+          autocomplete="email"
+        />
+
+        <p class="error-message email-error"></p>
+      </div>
+
+      <div class="password-fields">
+        <div class="form-group">
+          <label for="password">Password</label>
+
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Minimum 8 characters"
+            autocomplete="new-password"
+          />
+
+          <p class="error-message password-error"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="confirm-password">Confirm password</label>
+
+          <input
+            type="password"
+            id="confirm-password"
+            name="confirmPassword"
+            placeholder="Repeat password"
+            autocomplete="new-password"
+          />
+
+          <p class="error-message confirm-error"></p>
+        </div>
+      </div>
+
+      <!-- PAYMENT METHODS -->
+
+      <div class="payment-section">
+        <h3>Payment method</h3>
+
+        <p class="payment-description">
+          Choose your preferred payment method.
+        </p>
+
+        <div class="payment-methods">
+          <label class="payment-option">
+            <input
+              type="radio"
+              name="paymentMethod"
+              value="card"
+              checked
+            />
+
+            <span>Bank card</span>
+          </label>
+
+          <label class="payment-option">
+            <input
+              type="radio"
+              name="paymentMethod"
+              value="applePay"
+            />
+
+            <span>Apple Pay</span>
+          </label>
+
+          <label class="payment-option">
+            <input
+              type="radio"
+              name="paymentMethod"
+              value="googlePay"
+            />
+
+            <span>Google Pay</span>
+          </label>
+        </div>
+
+        <div class="card-setup">
+          <button type="button" class="add-card-btn">
+            + Add demo card
+          </button>
+
+          <div class="saved-card hidden">
+            <div class="card-brand">VISA</div>
+
+            <div class="saved-card-info">
+              <p>•••• •••• •••• 4242</p>
+              <span>Demo payment card</span>
+            </div>
+
+            <button type="button" class="delete-card-btn">
+              ×
+            </button>
+          </div>
+        </div>
+
+        <p class="error-message payment-error"></p>
+
+        <p class="demo-notice">
+          Demo mode. No real payments will be processed.
+        </p>
+      </div>
+
+      <div>
+        <label class="agreement">
+          <input
+            type="checkbox"
+            name="agreement"
+            id="agreement"
+          />
+
+          <span>I agree to the terms and conditions</span>
+        </label>
+
+        <p class="error-message agreement-error"></p>
+      </div>
+
+      <button class="primary-btn register-btn" type="submit">
+        Create account
+      </button>
+    </form>
+  </div>
+</section>

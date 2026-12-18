@@ -1,0 +1,261 @@
+/* REGISTRATION */
+
+.registration-page {
+  display: grid;
+  min-height: 100vh;
+  padding: 50px 20px;
+  place-items: center;
+  background:
+    radial-gradient(
+      ellipse at 15% 10%,
+      #e4ebff 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 90% 85%,
+      #e9e5ff 0%,
+      transparent 42%
+    ),
+    #f6f8fc;
+}
+
+.registration-card {
+  width: 100%;
+  max-width: 540px;
+  padding: 40px;
+  border: 1px solid #e8ebf3;
+  border-radius: 28px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(20, 35, 75, 0.03),
+    0 24px 80px rgba(20, 35, 75, 0.09);
+}
+
+.registration-card .logo {
+  margin-bottom: 34px;
+}
+
+.registration-card h1 {
+  font-size: 40px;
+  letter-spacing: -2px;
+  color: #182033;
+}
+
+.registration-card .description {
+  color: #7a8499;
+}
+
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  margin-top: 32px;
+}
+
+.password-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.agreement {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.agreement input {
+  width: 17px;
+  height: 17px;
+  margin: 0;
+}
+
+.agreement span {
+  font-size: 13px;
+  color: #68748a;
+}
+
+.register-btn {
+  margin-top: 4px;
+}
+
+/* PAYMENT METHOD */
+
+.payment-section {
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  border-color: var(--border);
+}
+
+.payment-description {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.payment-methods {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.payment-option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 10px 5px;
+  border: 1px solid #e3e7ef;
+  border-radius: 12px;
+  background-color: #f8f9fc;
+  color: #5e6a80;
+  text-align: center;
+  cursor: pointer;
+  transition:
+    background-color var(--transition),
+    border-color var(--transition),
+    color var(--transition);
+}
+
+.payment-option input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.payment-option span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.payment-option:hover {
+  border-color: #b1c4ff;
+  color: var(--primary);
+  background-color: #f2f5ff;
+}
+
+.payment-option:has(input:checked) {
+  border-color: #7e9dff;
+  background-color: #edf2ff;
+  color: #3157d6;
+
+  box-shadow: 0 0 0 3px rgba(65, 102, 232, 0.06);
+}
+
+.payment-option:has(input:focus-visible) {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+
+.card-setup {
+  margin-top: 14px;
+}
+
+.payment-section:not(:has(input[value="card"]:checked)) .card-setup {
+  display: none;
+}
+
+.add-card-btn {
+  width: 100%;
+  min-height: 50px;
+  border: 1px dashed #acc0ff;
+  border-radius: 12px;
+  background-color: #f5f8ff;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 500;
+  transition:
+    background-color var(--transition),
+    border-color var(--transition);
+}
+
+.add-card-btn:hover {
+  background-color: #eaf0ff;
+  border-color: var(--primary);
+}
+
+.saved-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px;
+  border: 1px solid #304b7a;
+  border-radius: 12px;
+  background-color: #f1f5ff;
+  border-color: #d3dfff;
+}
+
+.card-brand {
+  color: #3155c9;
+  font-size: 18px;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.saved-card-info {
+  flex: 1;
+}
+
+.saved-card-info p {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.saved-card-info span {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.delete-card-btn {
+  color: #8994a9;
+  font-size: 22px;
+}
+
+.delete-card-btn:hover {
+  color: var(--red);
+}
+
+@media (max-width: 600px) {
+  .registration-page {
+    padding: 24px 14px;
+  }
+
+  .registration-card {
+    padding: 24px;
+    border-radius: 22px;
+  }
+
+  .registration-card h1 {
+    font-size: 34px;
+  }
+
+  .registration-card .logo {
+    margin-bottom: 28px;
+  }
+
+  .registration-form {
+    margin-top: 26px;
+  }
+
+  .password-fields {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+@media (max-width: 380px) {
+  .registration-card {
+    padding: 18px;
+  }
+
+  .payment-methods {
+    gap: 6px;
+  }
+
+  .payment-option span {
+    font-size: 11px;
+  }
+}

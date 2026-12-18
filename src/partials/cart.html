@@ -1,0 +1,130 @@
+<aside class="order-panel">
+  <div class="panel-header">
+    <h2>Your order</h2>
+
+    <span class="items-count">0 items</span>
+  </div>
+
+  <ul class="order-list"></ul>
+
+  <!-- ORDER SETTINGS -->
+
+  <div class="order-settings">
+    <div class="form-group">
+      <label for="discount">Discount %</label>
+
+      <input
+        type="number"
+        id="discount"
+        name="discount"
+        min="0"
+        max="100"
+        value="0"
+      />
+    </div>
+
+    <div class="form-group">
+      <label for="guests">Guests</label>
+
+      <input
+        type="number"
+        id="guests"
+        name="guests"
+        min="1"
+        value="1"
+      />
+    </div>
+  </div>
+
+  <p class="error-message order-error"></p>
+
+  <!-- SUMMARY -->
+
+  <div class="order-summary">
+    <div class="summary-row">
+      <span>Subtotal</span>
+      <span class="subtotal">0 грн</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Discount</span>
+      <span class="discount-amount">0 грн</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Service charge (10%)</span>
+      <span class="service-charge">0 грн</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Per guest</span>
+      <span class="per-guest">0 грн</span>
+    </div>
+
+    <div class="total-row">
+      <span>Total</span>
+      <span class="total-price">0 грн</span>
+    </div>
+  </div>
+
+  <button class="primary-btn checkout-btn">
+    Review order
+  </button>
+
+  <button class="clear-order-btn">
+    Clear order
+  </button>
+</aside>
+
+<!-- CART ITEM TEMPLATE -->
+
+<template id="order-item-template">
+  <li class="order-item">
+    <img
+      class="order-image"
+      src="./img/dishes/burger.jpg"
+      alt="Burger"
+    />
+
+    <div class="item-info">
+      <h3 class="item-name">Burger</h3>
+
+      <p class="item-details">240 грн</p>
+
+      <div class="quantity-controls">
+        <button class="decrease-btn">−</button>
+
+        <span class="item-quantity">1</span>
+
+        <button class="increase-btn">+</button>
+      </div>
+    </div>
+
+    <span class="item-price">240 грн</span>
+
+    <button class="remove-btn" aria-label="Remove dish">
+      <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.7"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M3 6h18" />
+        <path d="M9 6V4h6v2" />
+        <path d="M5 6l1 15h12l1-15" />
+        <path d="M10 10v7M14 10v7" />
+      </svg>
+    </button>
+
+    <input
+      class="item-comment"
+      type="text"
+      placeholder="Add a comment..."
+      aria-label="Dish comment"
+    />
+  </li>
+</template>

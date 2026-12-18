@@ -1,0 +1,261 @@
+<section class="menu-section">
+  <div class="menu-header">
+    <div>
+      <h1>Menu.</h1>
+
+      <p class="description">
+        Discover your next favorite dish.
+      </p>
+    </div>
+
+    <input
+      class="search-input"
+      type="search"
+      name="search"
+      placeholder="Search dishes..."
+      aria-label="Search dishes"
+    />
+  </div>
+
+  <!-- CATEGORIES -->
+
+  <div class="categories">
+    <button class="category-btn active" data-category="all">
+      All
+    </button>
+
+    <button class="category-btn" data-category="main">
+      Main dishes
+    </button>
+
+    <button class="category-btn" data-category="salad">
+      Salads
+    </button>
+
+    <button class="category-btn" data-category="drinks">
+      Drinks
+    </button>
+  </div>
+
+  <!-- MENU LIST -->
+
+  <ul class="menu-list">
+    <!-- BURGER -->
+
+    <li
+      class="dish-card"
+      data-id="burger"
+      data-price="240"
+      data-category="main"
+      data-time="15"
+    >
+      <img
+        class="dish-image"
+        src="./img/dishes/burger.jpg"
+        alt="Burger"
+      />
+
+      <div class="dish-info">
+        <div class="dish-heading">
+          <h3 class="dish-name">Burger</h3>
+          <span class="dish-time">15 min</span>
+        </div>
+
+        <p class="dish-description">
+          Beef, cheddar, lettuce, tomato and signature sauce.
+        </p>
+
+        <div class="dish-bottom">
+          <span class="dish-price">240 грн</span>
+
+          <button class="add-dish-btn" aria-label="Add Burger">
+            +
+          </button>
+        </div>
+      </div>
+    </li>
+
+    <!-- CAESAR SALAD -->
+
+    <li
+      class="dish-card"
+      data-id="caesar"
+      data-price="180"
+      data-category="salad"
+      data-time="10"
+    >
+      <img
+        class="dish-image"
+        src="./img/dishes/caesar.jpg"
+        alt="Caesar salad"
+      />
+
+      <div class="dish-info">
+        <div class="dish-heading">
+          <h3 class="dish-name">Caesar salad</h3>
+          <span class="dish-time">10 min</span>
+        </div>
+
+        <p class="dish-description">
+          Chicken, parmesan, romaine lettuce and croutons.
+        </p>
+
+        <div class="dish-bottom">
+          <span class="dish-price">180 грн</span>
+
+          <button
+            class="add-dish-btn"
+            aria-label="Add Caesar salad"
+          >
+            +
+          </button>
+        </div>
+      </div>
+    </li>
+
+    <!-- PIZZA -->
+
+    <li
+      class="dish-card"
+      data-id="pizza"
+      data-price="320"
+      data-category="main"
+      data-time="18"
+    >
+      <img
+        class="dish-image"
+        src="./img/dishes/pizza.jpg"
+        alt="Pizza"
+      />
+
+      <div class="dish-info">
+        <div class="dish-heading">
+          <h3 class="dish-name">Pizza</h3>
+          <span class="dish-time">18 min</span>
+        </div>
+
+        <p class="dish-description">
+          Mozzarella, fresh basil and Italian tomato sauce.
+        </p>
+
+        <div class="dish-bottom">
+          <span class="dish-price">320 грн</span>
+
+          <button class="add-dish-btn" aria-label="Add Pizza">
+            +
+          </button>
+        </div>
+      </div>
+    </li>
+
+    <!-- STEAK -->
+
+    <li
+      class="dish-card"
+      data-id="steak"
+      data-price="450"
+      data-category="main"
+      data-time="25"
+    >
+      <img
+        class="dish-image"
+        src="./img/dishes/steak.jpg"
+        alt="Steak"
+      />
+
+      <div class="dish-info">
+        <div class="dish-heading">
+          <h3 class="dish-name">Steak</h3>
+          <span class="dish-time">25 min</span>
+        </div>
+
+        <p class="dish-description">
+          Grilled beef, rosemary, garlic and butter.
+        </p>
+
+        <div class="dish-bottom">
+          <span class="dish-price">450 грн</span>
+
+          <button class="add-dish-btn" aria-label="Add Steak">
+            +
+          </button>
+        </div>
+      </div>
+    </li>
+
+    <!-- LEMONADE -->
+
+    <li
+      class="dish-card"
+      data-id="lemonade"
+      data-price="90"
+      data-category="drinks"
+      data-time="5"
+    >
+      <img
+        class="dish-image"
+        src="./img/dishes/lemonade.jpg"
+        alt="Lemonade"
+      />
+
+      <div class="dish-info">
+        <div class="dish-heading">
+          <h3 class="dish-name">Lemonade</h3>
+          <span class="dish-time">5 min</span>
+        </div>
+
+        <p class="dish-description">
+          Fresh lemon, sparkling water, mint and ice.
+        </p>
+
+        <div class="dish-bottom">
+          <span class="dish-price">90 грн</span>
+
+          <button
+            class="add-dish-btn"
+            aria-label="Add Lemonade"
+          >
+            +
+          </button>
+        </div>
+      </div>
+    </li>
+
+    <!-- COFFEE -->
+
+    <li
+      class="dish-card"
+      data-id="coffee"
+      data-price="60"
+      data-category="drinks"
+      data-time="4"
+    >
+      <img
+        class="dish-image"
+        src="./img/dishes/coffee.jpg"
+        alt="Coffee"
+      />
+
+      <div class="dish-info">
+        <div class="dish-heading">
+          <h3 class="dish-name">Coffee</h3>
+          <span class="dish-time">4 min</span>
+        </div>
+
+        <p class="dish-description">
+          Freshly roasted premium Arabica coffee beans.
+        </p>
+
+        <div class="dish-bottom">
+          <span class="dish-price">60 грн</span>
+
+          <button class="add-dish-btn" aria-label="Add Coffee">
+            +
+          </button>
+        </div>
+      </div>
+    </li>
+  </ul>
+
+  <p class="no-results hidden">No dishes found.</p>
+</section>

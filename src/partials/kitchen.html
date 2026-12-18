@@ -1,0 +1,53 @@
+<section class="kitchen-panel">
+  <div class="panel-header">
+    <h2>In preparation</h2>
+
+    <span class="cooking-count">0 dishes</span>
+  </div>
+
+  <p class="panel-description">
+    Estimated preparation time
+  </p>
+
+  <ul class="kitchen-list"></ul>
+</section>
+
+<!-- COOKING ITEM TEMPLATE -->
+
+<template id="kitchen-item-template">
+  <li class="kitchen-item">
+    <div class="kitchen-top">
+      <img
+        class="kitchen-image"
+        src="./img/dishes/burger.jpg"
+        alt="Burger"
+      />
+
+      <div class="kitchen-info">
+        <h3 class="kitchen-name">Burger</h3>
+
+        <p class="kitchen-quantity">2 portions</p>
+
+        <span class="kitchen-status">
+          Preparing
+        </span>
+      </div>
+
+      <span class="cooking-timer" role="timer">
+        14:35
+      </span>
+    </div>
+
+    <progress
+      class="cooking-progress"
+      max="100"
+      value="35"
+    ></progress>
+
+    <div class="kitchen-footer">
+      <span class="kitchen-order-number">Order #001</span>
+
+      <span class="kitchen-start-time">14:30</span>
+    </div>
+  </li>
+</template>
